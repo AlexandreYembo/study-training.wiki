@@ -1,4 +1,3 @@
-# Identity Server 4
 ## Application Architectures and Security
 ### Service-based applications
 * WS-Secutiry (WCF)
@@ -19,9 +18,13 @@
 ### Token-based security
 * Client applications send tokens representing consent, to API (grant).
 
-### Reiventing the Wheel:
+### Reinventing the Wheel:
 * Expiration.
 * Token signing and validation.
 * Token format.
 * Authentication and authorisation.
 Securely delivering tokens to different application types.
+
+### With Identity Server 4 solve the issues of:
+* A central identity provider
+* A protocol that's safe for authentication and authorisation.

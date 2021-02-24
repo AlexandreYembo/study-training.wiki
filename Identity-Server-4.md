@@ -28,3 +28,12 @@ Securely delivering tokens to different application types.
 ### With Identity Server 4 solve the issues of:
 * A central identity provider
 * A protocol that's safe for authentication and authorisation.
+
+### Identity Provider (IDP)
+* Responsibility to authenticate the user and if needed, safely provide proof of identity to an application.
+
+### Identity and Access Management-related Tasks
+* User registration and management.
+* Looking out users.
+* Password policies, strength and resets.
+> Handle them in a central location and reuse them across applications.

@@ -1,4 +1,6 @@
-# Big O Notation
+# Big 
+
+O Notation
 References: https://www.bigocheatsheet.com/
 
 Big O notation is the language we use for talking about how long an algorithm takes to run.
@@ -8,8 +10,8 @@ Big O notation is the language we use for talking about how long an algorithm ta
 - We can measure what is code that can scale that as the number of Arrays or inputs increases.
 
 
-### Linear measure
-#### - 1 - BigO Name: O(n) --> Linear Time
+### Linear Time
+#### BigO Name: O(n)
 
 Performance: ```Fair```. In the Big-O complexity chart it is considered ```Yellow``` colour.
 
@@ -51,7 +53,8 @@ Result: ```O(1)```
 ```
 Result: ```O(1000)```
 
-#### - 2 - BigO Name: O(1) --> Constant Time
+### Constant Time
+#### BigO Name: O(1)
 No matter how many times the array increse, we are always just grabbing the first item in the array. It's a flat line in terms of scalability.
 
 Performance: ```Excellent```. In the Big-O complexity chart it is considered ```Green``` colour.

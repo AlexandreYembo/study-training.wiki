@@ -7,8 +7,8 @@ Big O notation is the language we use for talking about how long an algorithm ta
 - We can measure what is code that can scale that as the number of Arrays or inputs increases.
 
 
-### Linear Time
-#### BigO Name: O(n)
+# Linear Time
+## BigO Name: O(n)
 
 Performance: ```Fair```. In the Big-O complexity chart it is considered ```Yellow``` colour.
 
@@ -29,7 +29,7 @@ Operations      2
 
 
 
-##### Implementation:
+## Implementation:
 ```c#
     public void Linear(string[] arr){
         for(var i = 0; i < arr.Length; i++){
@@ -50,13 +50,13 @@ Result: ```O(1)```
 ```
 Result: ```O(1000)```
 
-### Constant Time
-#### BigO Name: O(1)
+# Constant Time
+## BigO Name: O(1)
 No matter how many times the array increse, we are always just grabbing the first item in the array. It's a flat line in terms of scalability.
 
 Performance: ```Excellent```. In the Big-O complexity chart it is considered ```Green``` colour.
 
-###### With 1 operation
+### With 1 operation
 ```
                 4               
                 3           
@@ -72,7 +72,7 @@ function compressFirstBos(boxes){
 }
 ```
 
-###### With 2 operations
+### With 2 operations
 ```
                 4               
                 3           
@@ -88,3 +88,29 @@ function compressFirstBos(boxes){
     console.log(boxes[1]);  //0(1)
 }
 ```
+
+
+
+
+# Big O Cheat Sheet: -Big Os-
+O(1) Constant- no loops
+O(log N) Logarithmic- usually searching algorithms have log n if they are sorted (Binary Search) O(n) Linear- for loops, while loops through n items
+O(n log(n)) Log Liniear- usually sorting operations
+O(n^2) Quadratic- every element in a collection needs to be compared to ever other element. Two nested loops
+O(2^n) Exponential- recursive algorithms that solves a problem of size N
+O(n!) Factorial- you are adding a loop for every element
+Iterating through half a collection is still O(n) Two separate collections: O(a * b)
+-What can cause time in a function?-
+Operations (+, -, *, /) Comparisons (<, >, ==)
+Looping (for, while)
+Outside Function call (function())
+-Rule Book-
+Rule 1: Always worst Case
+Rule 2: Remove Constants
+Rule 3: Different inputs should have different variables. O(a+b). A and B arrays nested would be O(a*b)
++ for steps in order
+* for nested steps
+Rule 4: Drop Non-dominant terms
+-What causes Space complexity?-
+Variables
+Data Structures Function Call Allocations

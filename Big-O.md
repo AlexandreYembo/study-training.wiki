@@ -1,6 +1,3 @@
-# Big 
-
-O Notation
 References: https://www.bigocheatsheet.com/
 
 Big O notation is the language we use for talking about how long an algorithm takes to run.
